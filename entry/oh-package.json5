@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Flipper-lite 入口模块",
+  "main": "",
+  "author": "LittleTech",
+  "license": "",
+  "dependencies": {}
+}

@@ -1,0 +1,6 @@
+{
+  "modelVersion": "26.0.0",
+  "description": "Flipper-lite 鸿蒙原型：NFC 读卡 / BLE 扫描 / 红外遥控（ArkTS / API 26）",
+  "dependencies": {},
+  "devDependencies": {}
+}

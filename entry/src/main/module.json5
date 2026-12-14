@@ -1,0 +1,93 @@
+{
+  "module": {
+    "name": "entry",
+    "type": "entry",
+    "description": "$string:module_desc",
+    "mainElement": "EntryAbility",
+    "deviceTypes": ["phone", "tablet"],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "metadata": [
+      {
+        "name": "ohos.arkui.UIMaterial.state",
+        "value": "default"
+      }
+    ],
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.NFC_TAG"
+      },
+      {
+        "name": "ohos.permission.ACCESS_BLUETOOTH",
+        "reason": "$string:bluetooth_reason",
+        "usedScene": {
+          "abilities": ["EntryAbility"],
+          "when": "inuse"
+        }
+      },
+      {
+        "name": "ohos.permission.MANAGE_INPUT_INFRARED_EMITTER"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "EntryAbility",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "description": "$string:EntryAbility_desc",
+        "icon": "$media:app_icon",
+        "label": "$string:EntryAbility_label",
+        "startWindowIcon": "$media:app_icon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true,
+        "skills": [
+          {
+            "entities": ["entity.system.home"],
+            "actions": ["ohos.want.action.home"]
+          },
+          {
+            "actions": ["ohos.nfc.tag.action.TAG_FOUND"],
+            "uris": [
+              {
+                "scheme": "tag-tech",
+                "type": "tag-tech/NfcA"
+              },
+              {
+                "scheme": "tag-tech",
+                "type": "tag-tech/NfcB"
+              },
+              {
+                "scheme": "tag-tech",
+                "type": "tag-tech/NfcF"
+              },
+              {
+                "scheme": "tag-tech",
+                "type": "tag-tech/NfcV"
+              },
+              {
+                "scheme": "tag-tech",
+                "type": "tag-tech/IsoDep"
+              },
+              {
+                "scheme": "tag-tech",
+                "type": "tag-tech/Ndef"
+              },
+              {
+                "scheme": "tag-tech",
+                "type": "tag-tech/MifareClassic"
+              },
+              {
+                "scheme": "tag-tech",
+                "type": "tag-tech/MifareUL"
+              },
+              {
+                "scheme": "tag-tech",
+                "type": "tag-tech/NdefFormatable"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

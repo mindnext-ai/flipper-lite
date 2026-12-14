@@ -1,0 +1,8 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "Flipper-lite 主模块" },
+    { "name": "EntryAbility_desc", "value": "Flipper-lite 入口" },
+    { "name": "EntryAbility_label", "value": "Flipper-lite" },
+    { "name": "bluetooth_reason", "value": "用于扫描周围的蓝牙低功耗设备并显示信号强度" }
+  ]
+}

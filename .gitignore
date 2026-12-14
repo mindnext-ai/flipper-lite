@@ -1,0 +1,18 @@
+/node_modules
+oh_modules/
+/.hvigor
+/.idea
+**/build
+**/.cxx
+*.hap
+*.hsp
+*.har
+.DS_Store
+# Signing materials — never commit
+*.p12
+*.cer
+*.p7b
+*.csr
+*.jks
+*.keystore
+local.properties

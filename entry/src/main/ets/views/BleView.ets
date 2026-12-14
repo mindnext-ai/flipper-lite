@@ -106,8 +106,9 @@ export struct BleView {
       this.deviceMap.clear();
       this.devices = [];
       ble.on('BLEDeviceFind', this.onDeviceFind);
-      // filters 传空数组扫描全部设备（官方文档 null 语义的 ArkTS 写法）；低功耗占空比 + 积极匹配
-      ble.startBLEScan([], {
+      // 官方规定：不用过滤器时 filters 必须传 null，传空数组 [] 会抛 401 Invalid parameter
+      const filters: Array<ble.ScanFilter> | null = null;
+      ble.startBLEScan(filters, {
         interval: 0,
         dutyMode: ble.ScanDuty.SCAN_MODE_LOW_POWER,
         matchMode: ble.MatchMode.MATCH_MODE_AGGRESSIVE

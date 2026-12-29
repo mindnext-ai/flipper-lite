@@ -66,3 +66,6 @@ Issue → branch → pull request → CI and bot review comments → merge. No d
 ## License / 许可证
 
 MIT — see [LICENSE](LICENSE).
+
+
+本仓库仅供学习研究，未经作者许可不得复制、商用或用于参赛。
